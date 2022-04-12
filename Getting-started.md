@@ -53,5 +53,5 @@ Choose your animation for your link using "data-animation" property. Actually th
 </body>
 </html>
 ```
-### More
+## More
 If your code don't work or you need some more information look at the examples or visit the other wiki-pages.

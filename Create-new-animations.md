@@ -27,3 +27,5 @@ You can easy use your new animation using `data-animation="yourAnimation"`. Now 
    ...
 </div>
 ```
+## Create a pull request
+If you want to add your animation to the repository, create a pull request.

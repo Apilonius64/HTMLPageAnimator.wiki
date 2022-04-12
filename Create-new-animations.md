@@ -21,7 +21,7 @@ Each animation has two @keyframes css rules. The first should end with "-in", th
 }
 ```
 ## Use new animations
-You can easy use your new animation using `data-animation="yourAnimation"`. Now your animated `div` file should be something like this:
+You can easy use your new animation using `data-animation="yourAnimation"`. Now your animated `div` should be something like this:
 ```html
 <div class="animated" data-animation="yourAnimation">
    ...
